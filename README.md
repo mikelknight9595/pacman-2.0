@@ -24,6 +24,7 @@ Get ready to enter the maze, collect 💎 gems, activate power-ups, dodge ghosts
 Clone the repository:
 
 $ git clone https://github.com/mikelknight9595/pacman-2.0.git
+
 $ cd pacman-2.0
 
 🚀 Launch the Game
